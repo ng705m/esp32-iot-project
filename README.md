@@ -87,4 +87,4 @@ https://github.com/user-attachments/assets/40baa2ea-6b87-4b77-9cc9-2a9f893a4632
 
 Full process from hardware bring-up, sensor integration, cloud upload, automation, PCB design to enclosure modeling.
 
-從硬體測試、感測器整合、雲端上傳、自動化、PCB 設計到外殼建模的完整流程。
+從硬體測試、感測器整合、雲端上傳、自動化、PCB 設計到外殼建模的完整流程。 - ##可參考AI_R&D_Log.md。
