@@ -6,9 +6,7 @@ Environment monitoring device with temperature, humidity, smoke sensing, OLED di
 
 [ESP32 Environment Monitoring System Demo](https://youtu.be/v3MZA-vUCO8)
 
-## Notes 
 
-Full process from hardware bring-up, sensor integration, cloud upload, automation, PCB design to enclosure modeling.
 從硬體測試、感測器整合、雲端上傳、自動化、PCB 設計到外殼建模的完整流程。詳細步驟與除錯記錄請參考 AI_R&D_Log.md [blocked]。
 
 ## Testing & Troubleshooting
@@ -88,7 +86,4 @@ https://github.com/user-attachments/assets/40baa2ea-6b87-4b77-9cc9-2a9f893a4632
 <img width="706" height="534" alt="3D print" src="https://github.com/user-attachments/assets/e2c33704-92fd-432f-af53-b3133e886a4c" />
 
 
-## Notes 
-
-Full process from hardware bring-up, sensor integration, cloud upload, automation, PCB design to enclosure modeling.
-從硬體測試、感測器整合、雲端上傳、自動化、PCB 設計到外殼建模的完整流程。詳細步驟與除錯記錄請參考 AI_R&D_Log.md [blocked]。
+NotesFull process from hardware bring-up, sensor integration, cloud upload, automation, PCB design to enclosure modeling.從硬體測試、感測器整合、雲端上傳、自動化、PCB 設計到外殼建模的完整流程。詳細步驟與除錯記錄請參考 AI_R&D_Log.md [blocked]。
